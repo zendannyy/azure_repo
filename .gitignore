@@ -9,6 +9,7 @@ __pycache__/
 terraform.tfvars
 
 # Compiled files
+*tfplan
 *.tfstate
 *.tfstate.backup
 *.tfvars
