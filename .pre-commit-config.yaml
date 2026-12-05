@@ -30,6 +30,18 @@ repos:
     hooks:
       - id: gitleaks
 
+  # terraform
+  - repo: https://github.com/antonbabenko/pre-commit-terraform
+    rev: v1.109.5 # Get the latest from: https://github.com/antonbabenko/pre-commit-terraform/releases
+    hooks:
+      - id: terraform_fmt
+      - id: terraform_docs
+        args:
+          - --hook-config=--path-to-file=README.md
+          - --hook-config=--add-to-existing-file=true
+          - --hook-config=--create-file-if-not-exist=true
+
+
   # --- Bicep compile + lint (local; needs az + bicep) ---
   - repo: local
     hooks:
