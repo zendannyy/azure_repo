@@ -4,3 +4,12 @@ __pycache__/
 .pre-commit-cache/
 *.sarif
 .DS_Store
+
+# tf
+terraform.tfvars
+
+# Compiled files
+*.tfstate
+*.tfstate.backup
+*.tfvars
+**/.terraform.lock.hcl
